@@ -1,0 +1,4 @@
+interface:
+  display_name: "Mathematical Exposition"
+  short_description: "Ash-Gross style for surveys and introductory math expositions."
+  default_prompt: "Use $mathematical-exposition to write or revise this survey or introductory exposition with clash-before-tool motivation, recurring protagonist objects, two-tier rigor, and explicit epistemic status."

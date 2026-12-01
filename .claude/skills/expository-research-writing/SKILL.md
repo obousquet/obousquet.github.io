@@ -4,7 +4,9 @@ description: >-
   Write or revise mathematical research papers in Olivier Bousquet's expository
   style: self-contained for motivated non-experts, rich in background and
   intuition, progressive disclosure from overview to full proofs, visual aids
-  (diagrams/tables), worked examples, and candid scope/limitations.
+  (diagrams/tables), worked examples, and candid scope/limitations. Use
+  mathematical-exposition instead for surveys, lecture notes, and introductory
+  expositions.
 ---
 
 # Expository Research Writing
@@ -55,4 +57,6 @@ targeting a mathematically literate reader outside the immediate subfield.
 
 When this skill conflicts with terse brevity, favor reader orientation and place
 routine technical bulk in appendices; use `proof-simplification` when proofs
-themselves carry avoidable mathematical machinery.
+themselves carry avoidable mathematical machinery, and use
+`mathematical-exposition` instead for surveys, lecture notes, or introductory
+expositions rather than original research papers.

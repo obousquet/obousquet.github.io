@@ -38,7 +38,8 @@ one shared objective without spawning parallel ledgers.
 | Task | Specialist and boundary |
 |---|---|
 | Turn ledgers/notes into a clean, self-contained mathematical paper | `ledger-to-journal-writeup`; audit proof contracts, collapse one-use lemmas, prune superseded modules |
-| Design exposition, motivation, examples, and progressive detail | `expository-research-writing`; narrative, worked examples, roadmaps, limitations |
+| Design exposition, motivation, examples, and progressive detail for a research paper | `expository-research-writing`; narrative, worked examples, roadmaps, limitations |
+| Write or revise a survey, introductory exposition, tutorial, or lecture notes | `mathematical-exposition`; Ash-Gross narrative arc, clash-before-tool motivation, two-tier rigor, explicit epistemic status |
 | Shorten or refactor an already-correct proof without losing rigor | `proof-simplification`; structural reduction, symbolic-then-numeric separation, interface cleanup |
 | Extract understanding before rewriting an opaque proof | `proof-exegesis`; conceptual mechanism first, then writing/simplification skill |
 | Peer review, jargon/terminology audit, or Skim PDF review queue | `latex-research-reviewer`; rigor, conventions, structural navigability, terminology audit, SyncTeX visual check |
