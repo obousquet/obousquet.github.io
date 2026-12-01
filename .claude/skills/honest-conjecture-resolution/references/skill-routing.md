@@ -27,8 +27,11 @@ selecting work, not as a checklist to run in full every round.
 
 Follow the **Thinker -> Builder** hand-off (`swarm-coordination.md`) before
 spending heavy `lean4-formalization` compute: survive paper checks and
-non-author faithfulness review first. Combine specialists only as needed on one
-shared objective without spawning parallel ledgers.
+non-author faithfulness review first. Move along the **Discovery Loop**
+(`proof-developer` -> `proof-simplification` -> `proof-exegesis` ->
+`theory-building` -> harder targets) whenever partial results start rhyming or
+simplify cleanly into a shared mechanism. Combine specialists only as needed on
+one shared objective without spawning parallel ledgers.
 
 ## Write, Review, And Publish
 

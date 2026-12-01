@@ -65,3 +65,38 @@ and infinite generalizations still require uniform proofs.
 - **Internal / quantitative recovery:** distinguish syntactic soundness from
   conservativity, and separate qualitative existence from constructive bounds or
   effective witnesses under limits/quotients.
+
+## 5. Unification Scorecard Anchors & Anti-Self-Deception Checks
+
+Rate each hallmark using anchored stages rather than percentages:
+
+| Stage | Evidence required to claim it |
+|---|---|
+| `None` | Not yet identified |
+| `Wrapper` | Notation or interface repackages hypotheses or restates the open core |
+| `Scoped` | Genuine object, engine, or law proved on a delimited regime (excluded regime named explicitly) |
+| `Unified` | Single engine or structure subsumes earlier ad hoc modules (reducing net proof debt) with a demonstrably simpler native residual |
+| `Breakthrough` | Settles a stubborn open target or proves a broad structural theorem beyond motivating examples |
+
+Use this compact table in ledgers or milestone overviews:
+
+| Hallmark | Stage | What Actually Changed | Exact Blocker / Falsifier |
+|---|---|---|---|
+| 1. Canonical internal object | `None..Breakthrough` | New objects/laws added | Missing invariants or wrapper parts |
+| 2. Heavy central engine | `None..Breakthrough` | Core theorem & subsumed modules | Regime left out / choreography remaining |
+| 3. Universal vs. native split | `None..Breakthrough` | Factored residual vs. generic machinery | Whether residual genuinely shrank |
+| 4. Non-obvious algebra / law | `None..Breakthrough` | Discovered identities or dualities | Exact missing law or unproved link |
+| 5. External target leverage | `None..Breakthrough` | Cracked adversaries / targets moved | Open conjectures & ruled-out routes |
+
+Guard against four failure modes when scoring:
+
+1. **No percentage inflation:** never advance a stage without a proved statement,
+   subsumed module, or verified obstruction; avoid subjective `%` scores.
+2. **Anti-rug-sweep test (Hallmark 3):** high factorization alongside stalled
+   Hallmark 5 warns that unsolved difficulty may simply have been labeled
+   "native input"—verify the residual shrank or solved a hard special adversary.
+3. **Subsumption check (Hallmark 2):** check whether the central engine actually
+   deletes or merges old modules instead of building multi-layer bridges on top.
+4. **Domain neutrality:** never force SPDE-style reconstruction or a Hopf
+   algebra onto problems better served by an obstruction functor, extremal duality,
+   or a short direct proof (`proof-simplification`).

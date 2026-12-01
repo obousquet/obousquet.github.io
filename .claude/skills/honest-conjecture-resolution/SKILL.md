@@ -58,6 +58,19 @@ not create competing ledgers. Standalone tasks need no campaign machinery.
     change; subsume superseded lemmas at checkpoints rather than accumulating
     clutter.
 
+## Ambition & Breakthrough Bias
+
+Epistemic honesty guards the floor; creative ambition drives the ceiling:
+
+- **Target the sharpest truth and smallest engine.** Prefer the strongest
+  plausible characterization or single unifying theorem over safe incremental
+  epsilons—then put bold claims immediately under red-team fire.
+- **Dissect hard adversaries for the missing invariant.** When a construction
+  breaks a route, analyze its anatomy until it names the exact hidden invariant
+  or structural obstruction rather than patching around one example.
+- **Collapse fronts proactively.** At milestones ask: *what single theorem would
+  collapse two or three active fronts into corollaries?*
+
 ## Check Existing Results First
 
 At campaign start/resume or before a substantial new route:
@@ -96,21 +109,27 @@ HTTPS dashboard link when configured.
 ## Core Operating Loop & Mode Selection
 
 1. Clarify objective (target resolution vs. standalone theory) and current mode.
-2. Compare 2–3 genuinely different approaches by payoff, evidence, hardest step,
-   and cheapest discriminating test (skip repeating this on routine steps).
-3. Select the smallest needed specialist set from `references/skill-routing.md`:
+2. Run the **Discovery Loop** upward and downward as mathematical structure
+   emerges: *Prove (`proof-developer`) -> Simplify (`proof-simplification`) ->
+   Expose Mechanism (`proof-exegesis`) -> Unify (`theory-building`) -> Attack
+   Harder Targets (`proof-developer` / `conjecture-explorer`)*. Escalate to
+   `theory-building` whenever 2–3 partial proofs begin rhyming—not only after
+   stalling.
+3. Compare 2–3 genuinely different approaches at checkpoints and select the
+   smallest needed specialist set from `references/skill-routing.md`:
    - `proof-developer` (prove a selected claim) or `conjecture-explorer`
-     (adversary/witness/finite checks);
-   - `alon-method` (one-way import via mathematical dictionary);
-   - `theory-building` (closures/world-building, generative calculi,
-     representation refinement, new settings/correspondences);
+     (adversaries, extremizer mining, certificate extraction);
+   - `alon-method` (distant-field import via mathematical dictionary);
+   - `theory-building` (closures, calculi, refined representations,
+     correspondences, Five-Hallmarks unification);
    - `proof-exegesis` (interpret an opaque proof) or `proof-simplification`
      (shorten/streamline a valid proof);
-   - `concentration-inequalities` (moment/tail bounds & loss audits);
-   - `lean4-formalization` (formal verification only after thinker +
-     faithfulness gates);
+   - `lean4-formalization` (formal verification after thinker + faithfulness
+     gates);
    - `literature-research` (local-first packets + primary verification);
    - `submission-prep` (scholarly preflight + arXiv clean-room bundling).
+   (Domain specialists such as `concentration-inequalities` remain in
+   `references/skill-routing.md`.)
 4. Execute with compute hygiene; assign independent `/swarm` or subagent work
    only when authorized under `references/swarm-coordination.md`.
 5. Record proved results, refutations, or subsumptions; run route review when

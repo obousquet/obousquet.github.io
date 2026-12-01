@@ -10,115 +10,122 @@ description: >-
 
 # Theory Building
 
-When local proof tactics stall—or when objects, operations, or analogies
-deserve structure of their own—develop the mathematical world directly. Build
-definitions, examples, constructions, invariants, and theorems together.
+When local tactics stall—or when partial proofs begin rhyming—build the
+mathematical world directly: definitions, examples, constructions, invariants,
+and unifying theorems. Inside a campaign, `honest-conjecture-resolution` retains
+status authority; return established laws, models, and obligations to the same
+campaign state, keeping developed theory visibly distinct from the initiating
+conjecture's status.
 
-Inside a campaign, `honest-conjecture-resolution` retains status authority;
-return established laws, models, witnesses, and open obligations to the
-existing campaign state rather than starting a parallel ledger. Keep progress
-on the developed theory visibly distinct from progress on any initiating
-conjecture: a coherent theory can be a standalone contribution even when its
-return to an open problem remains unknown.
+Choose among the four interacting lenses below plus the Five-Hallmarks
+scorecard; load [constructions and checks](references/constructions-and-checks.md)
+for technical patterns and stage anchors.
 
-Choose among the four interacting directions below by what the mathematics needs
-now; they are complementary lenses, not sequential gates. For concrete
-checklists and construction patterns, load
-[constructions and checks](references/constructions-and-checks.md).
+## Generative Catalysts (Aim High, Verify Strictly)
+
+- **Ask for the "ideal object."** Ask: *what ideal (seemingly impossible)
+  object, if it existed, would turn this cluster of hard theorems into three
+  lines—and what minimal enlargement, extra data, or renormalization lets it
+  exist?*
+- **Formulate bold falsifiable conjectures.** State sharp characterizations,
+  exact obstruction thresholds, or universal dualities rather than cautious
+  sufficient conditions, then immediately try to break them with red-team
+  adversaries.
+- **Test cross-problem leverage.** Check whether a proposed internal object or
+  central theorem attacks a second problem outside the originating narrow prompt.
 
 ## 1. Territory, Closure, And Foundations
 
-Start from actual mathematical objects, neighboring phenomena, and ordinary,
-extremal, and boundary examples (check `research-knowledge` and
-`literature-research` first so known theory is reused).
+Start from concrete objects, neighboring phenomena, and extremal/boundary cases
+(checking `research-knowledge` and `literature-research` first):
 
-- **Vary and enlarge.** Test restrictions, products, quotients, extensions,
-  gluing, duals, limits, or completions. Identify which distinctions are
-  essential and which properties break under an enlargement.
-- **Close under constructions.** Record input/output types, admissibility, and
-  interpretation for each construction; produce explicit witnesses when a class
-  fails closure and compare candidate enlargements (enriched objects, latent
-  presentations, formal expressions, or ambient spaces).
-- **Separate three distinct claims:** (1) syntactic well-formedness,
-  (2) existence and well-defined realization of the object, and (3) structural or
-  quantitative theorems about it. Formal closure never proves an analytic
-  estimate or a universal property without an existence/uniqueness argument.
-- **Assess cumulatively.** Judge foundations by what can now be constructed,
-  compared, or explained—not by whether every turn yields an immediate lemma for
-  the initiating conjecture. Redirect only for mathematical reasons: artificial
-  elaboration, unsupported laws, or circularity.
+- **Vary and close.** Test restrictions, products, quotients, extensions,
+  gluing, duals, limits, or completions. Record types, admissibility, and
+  witnesses leaving the class; compare enriched presentations and ambient
+  enlargements.
+- **Keep three claims separate:** syntactic well-formedness, well-defined
+  realization, and structural/quantitative theorems. Formal closure never proves
+  existence or estimates on its own.
+- **Assess cumulatively.** Judge foundations by new explanatory power, unified
+  constructions, and surviving comparisons—not immediate single-turn lemmas.
 
 ## 2. Generative Operations And Calculi
 
-When recurring constructions suggest hidden algebra, build syntax, semantics,
-and estimates together:
+When recurring arguments hide shared algebra, build syntax, semantics, and
+bounds together:
 
-- **Capture the mechanism, not prose.** Record each primitive operation's
-  domains, admissibility conditions, conserved data (signs, source provenance,
-  degrees, regularity, scales), and error propagation.
-- **Inspect composites and defects.** Compute small well-typed composites; prove
-  identities where they hold and compute commutators or remainders where they
-  fail. Let observed algebraic behavior suggest the structure (vector/graded
-  space, action, tree substitution, descent data) rather than prescribing an
-  elaborate label in advance.
-- **Prove reliability via concrete models.** Establish leaf certificates,
-  primitive admissibility, compatibility under quotienting, and structural
-  induction for finite expressions plus a readout theorem translating the root
-  certificate back to the target claim. Infinite or limiting expressions require
-  separate convergence/continuity proofs.
-- **Keep hard inputs exposed.** Never absorb the essential bound or conclusion
-  into an interface assumption or leaf certificate without proving it on actual
-  models. Track completeness and optimality separately from soundness.
+- **Record mechanism, not prose.** Capture primitive operations' domains,
+  admissibility, conserved data (signs, provenance, regularity, scales), and
+  error propagation.
+- **Compute composites & defects.** Test small composites, prove exact
+  identities, calculate commutators/remainders, and let observed behavior suggest
+  the algebra instead of prescribing jargon upfront.
+- **Prove reliability on concrete models.** Pair leaf theorems, primitive
+  admissibility, structural induction, and a root readout theorem (plus limit
+  convergence if infinite). Never hide the essential bound inside an interface
+  assumption without proving it on models.
 
 ## 3. Representation Refinement
 
-When an invariant, summary, or quotient loses data needed by intended
-observations $Q: X \to Y$ or operations $u$:
+When a summary or quotient loses data required by observations $Q: X \to Y$ or
+operations $u$:
 
 | Observed failure | Diagnosis and action |
 |---|---|
-| Concrete object violates the claimed target | Correct or refute the target itself |
-| Proposed auxiliary identity fails | Revise the algebraic law; target may still hold |
-| Equal retained summaries give different required values $Q$ | Refine the representation $\alpha$ or weaken exact recovery |
-| Operation leaves the object class | Enlarge the objects/presentations and prove comparison |
-| Identity holds, quantitative control is absent | Prove the missing analytic or combinatorial estimate |
+| Concrete object violates target | Correct or refute the target itself |
+| Proposed auxiliary identity fails | Revise the law; target may survive |
+| Equal retained summaries give unequal $Q$ | Refine representation $\alpha$ or weaken exact recovery |
+| Operation leaves object class | Enlarge objects/presentations and prove comparison |
+| Identity holds, quantitative control absent | Prove the missing estimate |
 
-- **Exact recovery vs. bounds.** An exact readout $Q(x) = q(\alpha(x))$ exists
-  iff $Q$ is constant on every $\alpha$-fiber; a single pair with
-  $\alpha(x)=\alpha(y)$ and $Q(x)\ne Q(y)$ refutes exact recovery, whereas
-  refuting a common upper bound requires violating the bound itself. Deterministic
-  induced operations also require $\alpha(x)=\alpha(y)\Rightarrow\alpha(u(x))=\alpha(u(y))$
-  and matching definedness domains.
-- **Meaningful repairs.** Adjoin the missing datum suggested by the failed law
-  (sign, source labels, transition data, or remainder), prove separation and
-  the repaired laws globally, and verify that computing the extra data does not
-  hide the original problem. When $X$, $U$, and $Q$ are explicitly finite, use
-  partition refinement or observable-space pullback iteration as a diagnostic.
+- **Exact recovery vs. bounds:** exact readout $Q(x)=q(\alpha(x))$ exists iff
+  $Q$ is constant on $\alpha$-fibers; refuting a common upper bound requires
+  violating the bound itself. Deterministic operations also require congruence
+  under $\alpha$ and matching definedness domains.
+- **Meaningful repairs:** adjoin the minimal missing datum (sign, source labels,
+  transition, remainder) without smuggling the unresolved problem into $\alpha$,
+  and use finite partition/observable-space refinement when inputs are finite.
 
 ## 4. Settings And Two-Way Correspondences
 
-When existing morphisms or foundations obstruct constructions, design the setting
-or dictionary itself with explicit comparison obligations:
+Design new settings or dictionaries with explicit comparison obligations:
 
-- **Enlargements and completions.** Specify the embedding $J: C \to D$, test
-  objects/morphisms, what information is retained or identified, and any
-  limits/exactness lost in passage.
-- **Functors and dualities.** Specify categories, variance, and exact strength
-  (equivalence, adjunction, isomorphism-class bijection, or partial image
-  correspondence). Matching numerical invariants never proves equivalence.
-- **Preservation vs. reflection.** A theorem proved in the image or completion
-  only settles the original object once reflected back with explicit quantifiers,
-  domains, and effective bounds (qualitative compactness does not grant uniform
-  finite bounds). For formal/internal languages, keep conservativity over the
-  base theory distinct from model existence and avoid silently altering trusted
-  axioms.
+- **Enlargements & completions ($J: C \to D$):** specify test morphisms, retained
+  vs. identified structure, and lost exactness/limits.
+- **Correspondences ($F, G$):** specify variance and exact claim (equivalence,
+  adjunction, restricted-image inverse, or partial dictionary); matching
+  invariants alone never establishes equivalence.
+- **Preservation vs. reflection:** reflect image theorems back with explicit
+  quantifiers and effective bounds (qualitative compactness gives no uniform
+  finite bounds; keep model existence separate from conservativity).
+
+## 5. Unification Scorecard (Five Hallmarks)
+
+At consolidation milestones in a unification or `theory-building` campaign (not
+for standalone proofs), evaluate maturity across five domain-neutral hallmarks
+inspired by Hairer's theory of regularity structures:
+
+1. **Canonical internal object:** genuine object with internal laws and
+   transformations, not a thin hypothesis-bundling wrapper.
+2. **Heavy central engine:** one nontrivial reusable theorem carrying the core
+   load and subsuming earlier ad hoc modules instead of stacking another layer.
+3. **Universal-vs-native factorization:** clean split leaving a demonstrably
+   smaller or more tractable native residual rather than the open core renamed.
+4. **Non-obvious algebra or structural law:** unexpected identities, dualities,
+   linearizations, or group/operator actions discovered from interactions rather
+   than put in by hand.
+5. **External leverage on hard targets:** cracks stubborn conjectures or decisive
+   adversaries beyond toy benchmarks.
+
+Score with anchored stages (`None`, `Wrapper`, `Scoped`, `Unified`,
+`Breakthrough`) plus **What changed** and **Exact blocker / falsifier**—never
+subjective percentages. Reading the profile (`5 -> 3 & 1 -> 2 & 4 -> back to 5`)
+exposes the bottleneck; see Section 5 of
+[constructions and checks](references/constructions-and-checks.md).
 
 ## Boundaries And Handoff
 
-Use `alon-method` when a one-way encoding into an existing external theorem
-suffices; `proof-exegesis` to extract the mechanism from an existing solved
-argument; `proof-simplification` to shorten an already-valid proof; and
-`proof-developer` for proving a selected standalone claim. Keep durable
-definitions, examples, comparison maps, and open structural questions in the
-owning project's documents with exact proof status separated from analogies or
-conjectural extensions.
+Use `alon-method` for one-way external theorem imports, `proof-exegesis` to
+expose a proof's bare mechanism, `proof-simplification` to shorten a valid
+proof, and `proof-developer` to prove a selected claim. Keep durable models,
+comparisons, and exact statuses in the project's own artifacts.

@@ -11,125 +11,39 @@ description: >-
 
 # Biomedical Study Appraiser
 
-Critically evaluate a biomedical paper, trial record, case report, cohort study,
-animal experiment, or in vitro study. The output should distinguish what the
-data directly show from what the authors infer.
+Critically evaluate a single paper, trial registry record, cohort, animal study,
+or *in vitro* experiment—separating what the data actually show from what the
+authors claim. If only an abstract is available, state that limit explicitly.
 
-## Step 0: Inputs
+## Audit Workflow
 
-Use the paper, DOI, PMID, trial registry record, PDF, abstract, or user-provided
-excerpt. If the full text is not available, say so and limit confidence.
+1. **Extract study facts:** design, population/model (species/strain/cell line/
+   cohort), sample size & power, inclusion/exclusion, intervention vs. control,
+   dose/route/timing/duration/follow-up, primary vs. secondary endpoints,
+   statistical methods, and funding/conflicts.
+2. **Assess internal validity:**
+   - *All studies:* randomization, allocation concealment, blinding (participants,
+     clinicians, assessors), control quality, baseline balance, attrition/ITT vs.
+     per-protocol, multiple testing, endpoint switching, confounding control,
+     effect sizes/CIs, and data/code/protocol availability.
+   - *Animal studies:* randomization, blinding, litter/cage effects, sex balance,
+     strain/housing suitability, humane endpoints.
+   - *In vitro studies:* cell-line authentication, passage number, mycoplasma
+     control, physiologic vs. supraphysiologic dosing, independent biological
+     replicates, assay specificity.
+3. **Assess external/translational validity:** clinical population & disease
+   stage fit, realistic dose/route/timing, clinical vs. surrogate endpoint,
+   species transferability, subgroup gaps (age/sex/comorbidities/co-meds), and
+   safety follow-up adequacy.
+4. **Claim-by-claim audit:** classify each headline author claim (`Directly
+   supported` / `Partially supported` / `Mechanistically plausible, not
+   established` / `Unsupported` / `Contradicted`), citing exact tables/figures
+   or registry entries.
 
-When the user has not specified the appraisal target, ask for the study or claim
-to evaluate.
+## Output & Standards
 
-## Step 1: Extract Study Facts
-
-Record:
-
-- Citation, year, journal/preprint server, DOI/PMID/trial ID.
-- Study type and design.
-- Population/model: humans, animal species/strain, cell line, organoid, tissue, ex vivo system.
-- Sample size and power calculation.
-- Inclusion/exclusion criteria.
-- Intervention/exposure and comparator/control.
-- Dose, route, timing, duration, and follow-up.
-- Primary and secondary endpoints.
-- Statistical methods.
-- Funding, sponsor, and conflicts of interest.
-
-## Step 2: Internal Validity
-
-Assess whether the study design supports the causal or mechanistic claim:
-
-- Randomization and allocation concealment.
-- Blinding of participants, clinicians, investigators, and outcome assessors.
-- Control group quality.
-- Baseline balance.
-- Attrition, missing data, and analysis population.
-- Multiple testing and endpoint switching.
-- Confounding and adjustment strategy.
-- Appropriateness of statistical model.
-- Effect size, confidence intervals, and clinical/practical significance.
-- Reproducibility of methods and availability of data/code/protocol.
-
-For animal studies, also check randomization, blinding, litter/cage effects,
-sex balance, strain choice, housing conditions, and humane endpoints.
-
-For in vitro studies, also check cell line identity, passage number,
-contamination/mycoplasma control, physiologic dose range, replicate structure,
-and assay specificity.
-
-## Step 3: External Validity
-
-Assess whether the result generalizes:
-
-- Does the population match the claimed clinical population?
-- Is the disease stage comparable?
-- Are dose, route, timing, and duration realistic?
-- Are endpoints clinically meaningful or merely surrogate/mechanistic?
-- Are animal or cell models known to reproduce the human biology?
-- Are there sex, age, ancestry, comorbidity, or medication-interaction limits?
-- Are safety outcomes measured long enough and broadly enough?
-
-## Step 4: Claim-by-Claim Audit
-
-List each major claim and classify it:
-
-- Directly supported.
-- Partially supported.
-- Mechanistically plausible but not established.
-- Unsupported by the presented data.
-- Contradicted or weakened by the presented data.
-
-For each claim, cite the exact result, endpoint, figure/table, or registry field
-when available.
-
-## Step 5: Output
-
-Use this structure:
-
-```markdown
-# Study Appraisal: [Citation]
-
-## Study Snapshot
-| Field | Details |
-|------|---------|
-| Study type | |
-| Population/model | |
-| Sample size | |
-| Intervention/exposure | |
-| Comparator/control | |
-| Primary endpoint | |
-| Follow-up | |
-
-## What the Data Directly Show
-[Concrete findings with effect sizes where available.]
-
-## Strengths
-[Design features that increase credibility.]
-
-## Major Limitations
-[Design, statistical, endpoint, bias, and model limitations.]
-
-## Bias and Confounding Risks
-[Specific risks, not generic warnings.]
-
-## Translational or Clinical Relevance
-[Human relevance, dose realism, endpoint relevance, safety.]
-
-## Claim-by-Claim Assessment
-| Claim | Supported? | Reason |
-|------|------------|--------|
-
-## Confidence Rating
-[High / Moderate / Low / Very low] with one paragraph justification.
-```
-
-## Standards
-
-- Never let the abstract substitute for the methods and results.
-- Treat preclinical studies as preclinical, even when mechanistically strong.
-- Treat uncontrolled human studies as hypothesis-generating unless the effect is unusually clear and alternative explanations are weak.
-- Report null and adverse findings with the same care as positive findings.
-- If a study is underpowered, say which conclusions are especially unstable.
+Present Study Snapshot, What the Data Directly Show, Strengths, Major
+Limitations, Bias/Confounding Risks, Translational Relevance, Claim-by-Claim
+table, and Confidence Rating (`High`/`Moderate`/`Low`/`Very low`). Never let
+abstracts substitute for methods/results, never promote uncontrolled or
+preclinical work as clinical proof, and weigh null/adverse outcomes equally.

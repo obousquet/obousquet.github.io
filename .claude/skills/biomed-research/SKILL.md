@@ -12,112 +12,41 @@ description: >-
 
 # Biomedical Research Umbrella
 
-Use this at the beginning of a biomedical or medicine research session to set
-the operating standard and choose the right specialized skill. This file should
-stay light: it routes the work and enforces shared principles; the detailed
-workflows live in the specialized skills.
-
-## Local results before web search
-
-Every prior-work search starts with the common extracted literature, even when
-web browsing will also be needed. Search succinct result statements and project
-notes first with `python3 scripts/research_library.py search 'terms'`; add
-`--sources` to search full extracted text. Read `merged-results.md` when present,
-then the underlying extraction and its provenance. These local statements may
-match the current question better than an abstract or web snippet. Browse for
-gaps, primary-source verification, or updates; finding a paper online is not a
-reason to download or convert it again when an adequate local version exists.
-
-## Shared literature source
-
-Before acquiring or extracting papers, use `literature-research` to search and
-reuse the configured common library. Store new source packets in its `biomed`
-section, with project interpretation in separate notes. Do not start a new
-per-project download cache.
-
-## Specialized Skills
-
-Load the relevant skill before doing the task:
-
-- `biomed-literature-reviewer`: broad literature searches across PubMed,
-  trial registries, systematic reviews, regulatory documents, animal studies,
-  in vitro studies, case reports, cohorts, and randomized trials.
-- `biomed-study-appraiser`: close critical appraisal of one paper, trial record,
-  case report, cohort, animal experiment, or in vitro study.
-- `biomed-evidence-synthesizer`: compare and integrate multiple studies,
-  especially when results conflict or evidence types differ.
-- `clinical-translational-checker`: determine whether mechanistic, animal,
-  biomarker, or in vitro claims have credible human clinical support.
+Route biomedical and clinical research tasks to the smallest specialized skill
+set while enforcing strict separation of preclinical vs. human clinical
+evidence. Always check local extracted literature first via `literature-research`
+(`python3 scripts/research_library.py search 'terms'`); store new durable
+packets under the `biomed` library section and never build a separate repo-local
+cache.
 
 ## Routing
 
-Use this routing table:
+| User need | Load |
+|---|---|
+| Broad search / map evidence on X | `biomed-literature-reviewer` |
+| Critically appraise one paper or trial | `biomed-study-appraiser` |
+| Compare/reconcile multiple studies | `biomed-evidence-synthesizer` |
+| Check human clinical translation / efficacy | `clinical-translational-checker` |
+| Molecule/mechanism claimed to treat disease Y | `biomed-literature-reviewer` + `clinical-translational-checker` |
 
-| User Need | Load |
-|----------|------|
-| "Find the literature on X" | `biomed-literature-reviewer` |
-| "What does this paper show?" | `biomed-study-appraiser` |
-| "Compare these studies" | `biomed-evidence-synthesizer` |
-| "Is this clinically proven in humans?" | `clinical-translational-checker` |
-| "This molecule/pathway may affect disease Y" | `biomed-literature-reviewer` plus `clinical-translational-checker` |
-| "The animal data look strong; does it translate?" | `clinical-translational-checker` |
-| "The papers disagree" | `biomed-evidence-synthesizer` |
-| "Can we cite this study?" | `biomed-study-appraiser` |
+## Shared Evidence Standards
 
-When multiple apply, load the minimum set that covers the task.
-
-## Shared Standards
-
-Always distinguish:
-
-- Human clinical evidence.
-- Human observational or biomarker evidence.
-- Animal evidence.
-- Ex vivo, organoid, in vitro, biochemical, or computational evidence.
-- Review articles, editorials, hypotheses, and speculation.
-
-Always check:
-
-- Study design and control quality.
-- Sample size, power, attrition, and missing data.
-- Endpoint relevance: clinical outcome, validated surrogate, exploratory biomarker, or mechanistic assay.
-- Dose, route, timing, duration, and follow-up.
-- Population/model fit and species differences.
-- Safety, adverse events, toxicity, and drug interactions.
-- Replication, negative studies, unpublished completed trials, and terminated trials.
-- Funding source, sponsor role, and conflicts of interest when relevant.
-
-## Evidence Language
-
-Use cautious evidence labels:
-
-- Clinically established.
-- Clinically supported but incomplete.
-- Preliminary human evidence.
-- Human association only.
-- Mechanistically plausible but clinically unproven.
-- Animal-only.
-- In vitro only.
-- Mixed or inconclusive.
-- Unsupported.
-- Contradicted by stronger evidence.
-
-Do not use clinical efficacy language for animal-only or in vitro-only findings.
-Do not equate biomarker movement with patient benefit unless the biomarker is a
-validated surrogate for that clinical context.
-
-## Session Workflow
-
-1. Clarify the exact claim or research question.
-2. Identify whether the task is search, appraisal, synthesis, translation, or a combination.
-3. Load the specialized skill(s).
-4. Search or evaluate primary sources when the user asks for current evidence.
-5. Separate evidence by tier and model.
-6. Produce a concise bottom line plus the evidence table or appraisal details needed to audit it.
+- **Separate evidence tiers explicitly:** guideline/RCT human clinical outcomes;
+  human observational or biomarker data; animal models; ex vivo / organoid / *in
+  vitro* / computational assays; reviews/speculation.
+- **Audit core validity factors:** design & controls, sample size/power/attrition,
+  clinical vs. surrogate/exploratory endpoint, dose/route/timing/duration/
+  follow-up, model/species fidelity, adverse events/toxicity/interactions,
+  unpublished or terminated trials, replication, and sponsor conflicts.
+- **Cautious evidence labels:** `Clinically established`, `Clinically supported
+  but incomplete`, `Preliminary human evidence`, `Human association only`,
+  `Mechanistically plausible but clinically unproven`, `Animal-only`, `In vitro
+  only`, `Mixed or inconclusive`, `Unsupported`, `Contradicted by stronger
+  evidence`. Never claim clinical efficacy from animal/*in vitro* data or treat
+  unvalidated biomarker changes as clinical benefit.
 
 ## Safety Boundary
 
-Biomedical research support is not medical advice. For clinical decisions,
-diagnosis, treatment, dosing, medication changes, or urgent symptoms, tell the
-user to consult an appropriate licensed clinician. Still provide rigorous
-research analysis when requested, clearly framed as evidence review.
+Biomedical research analysis is not medical advice. For personal diagnosis,
+treatment, dosing, or medication changes, direct the user to a licensed
+clinician while still delivering rigorous evidence review as requested.

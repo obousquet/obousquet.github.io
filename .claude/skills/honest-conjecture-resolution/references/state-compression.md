@@ -75,7 +75,11 @@ Output a concrete choice: **Continue** (named new test), **Change mechanism**
 (named new structure escaping the old failure), **Pursue independent theory**
 (`theory-building` milestone with explicit conjecture status), or **Hold**
 (exact reopening condition). Note that sustained `theory-building` programmes use
-natural consolidation milestones rather than fixed attempt limits.
+natural consolidation milestones rather than fixed attempt limits. At those
+consolidation milestones, evaluate unification maturity using the five-hallmark
+scorecard in `theory-building` (anchored stages plus explicit blockers—never
+subjective percentages) so imbalances between factorization, engine strength, and
+open targets guide the next pivot.
 
 When stuck repeatedly at the same obstacle, drop the chronological route story
 and draft one 5-line **problem packet** from scratch (original target & exact
