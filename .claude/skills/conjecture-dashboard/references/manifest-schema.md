@@ -61,3 +61,7 @@ Reference schema for `dashboard.json` (or `*dashboard*.json`), rendered by
 - `description` (legacy aliases `summary`, `summary_md`, `summary_file`),
   `description_md`, `description_file`, `links` (`{label, href}`; `1–3`
   inline, longer groups auto-collapsed).
+
+## Dashboard audio
+
+Optional `audio` object with `file` (an adjacent MP3 filename) and `version` (the recorded dashboard version as an integer). Preserve it when updating the briefing.

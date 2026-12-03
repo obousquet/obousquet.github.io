@@ -70,3 +70,19 @@ across `goal`, `honest_assessment`, `latest_progress`, and changed nodes:
    generated `*.md.html` side previews in `.gitignore`, link `dashboard.html`
    from the repo/site index, and include the campaign's full public HTTPS URL
    in round summaries per `reporting-and-artifacts.md`.
+
+## Dashboard audio
+
+Generate or refresh a recording only on explicit user request. From the campaign
+root, use the dashboard's version number and a saved Mistral voice ID:
+
+```bash
+python3 dashboard2speech.py dashboard.json dashboard_spoken.txt \
+  --version 12 --voice-id YOUR_VOICE_ID
+```
+
+In workspaces that use the shared tools directly, run the script from the
+ResearchTools checkout with the same campaign paths. This command uses the
+Mistral SDK and `MISTRAL_API_KEY` to generate and attach a versioned MP3.
+Preserve the existing `audio` attachment during ordinary dashboard updates,
+including when the dashboard version advances.
