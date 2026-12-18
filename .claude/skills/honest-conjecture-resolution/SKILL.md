@@ -22,7 +22,7 @@ not create competing ledgers. Standalone tasks need no campaign machinery.
 - `references/swarm-coordination.md`: Antigravity `/swarm` discipline, briefs,
   five seat roles, authority separation, typed dispositions, and gates.
 - `references/state-compression.md`: progress accounting, route review,
-  anti-micro-case circuit breaker, checkpoint pruning, proxy/pivot checks.
+  anti-micro-case circuit breaker, manuscript consolidation, proxy/pivot checks.
 - `references/reporting-and-artifacts.md`: self-contained round summaries, public
   dashboard links, ledger/TeX/dashboard ownership, and SyncTeX build sync.
 
@@ -54,9 +54,9 @@ not create competing ledgers. Standalone tasks need no campaign machinery.
 9. **Preserve native structure.** Before adopting a proxy or generic import,
    audit what data (signs, colors, paired layers, labels, compatibility) it
    forgets.
-10. **Control overhead and prune.** Sync views only when displayed claims
-    change; subsume superseded lemmas at checkpoints rather than accumulating
-    clutter.
+10. **Consolidate before continuing.** Every new result triggers manuscript
+    review. Reread recent proofs, integrate improvements, then commit and push
+    the round's changes before the next iteration.
 
 ## Ambition & Breakthrough Bias
 
@@ -101,10 +101,30 @@ attempts** (across names, turns, and workers; sooner on failure), or after **2
 consecutive micro-case waves** (see `references/state-compression.md`). Theory
 programmes use cumulative milestones instead of fixed attempt limits.
 
-Close every round using [reporting-and-artifacts.md](references/reporting-and-artifacts.md):
-self-contained mathematical prose (objects, question, what changed, remaining
-gap, explicit assumptions/coverage) before links, plus the campaign's public
-HTTPS dashboard link when configured.
+When casework stalls, explicitly consider a
+[related theory question](references/state-compression.md#pursue-a-related-question)
+alongside fresh attacks on the conjecture. Ask what would still be worth
+discovering if the conjecture were settled tomorrow. A promising answer can
+justify a temporary detour or an independent paper even without a known route
+back.
+
+### Before the next iteration
+
+Apply this even between iterations in one user turn, including theory work.
+The longer review intervals above govern strategy only.
+
+1. For each new, strengthened, corrected or refuted result, use
+   [ledger-to-journal-writeup](../ledger-to-journal-writeup/SKILL.md) to
+   [scan the active manuscript](references/state-compression.md#consolidate-each-result)
+   for earlier arguments it simplifies or replaces. Make the edits now.
+2. Use [proof-simplification](../proof-simplification/SKILL.md) to reread
+   each new or revised proof and affected earlier proofs. Apply and verify
+   sound shortcuts. Resolve gaps or downgrade the claim before relying on it.
+3. [Close every round](references/reporting-and-artifacts.md#finish-every-campaign-round),
+   including unsuccessful attempts. Sync affected artifacts, commit and push
+   the round's changes, and verify the push. Report the mathematics, remaining
+   gap, consolidation outcome, Git status and public dashboard link when configured.
+   On resume, check for unfinished consolidation or unpublished changes first.
 
 ## Core Operating Loop & Mode Selection
 
@@ -132,9 +152,8 @@ HTTPS dashboard link when configured.
    `references/skill-routing.md`.)
 4. Execute with compute hygiene; assign independent `/swarm` or subagent work
    only when authorized under `references/swarm-coordination.md`.
-5. Record proved results, refutations, or subsumptions; run route review when
-   triggered; prune superseded material and synchronize ledger, TeX, PDF
-   (SyncTeX), and dashboard at checkpoints.
+5. Record the outcome and run route review when triggered. Complete
+   [the round contract](#before-the-next-iteration) before choosing more work.
 
 ## Compute Hygiene On EC2
 

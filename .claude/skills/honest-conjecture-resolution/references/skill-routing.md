@@ -35,6 +35,11 @@ one shared objective without spawning parallel ledgers.
 
 ## Write, Review, And Publish
 
+At [round close](../SKILL.md#before-the-next-iteration), use the incremental
+pass in `ledger-to-journal-writeup` for each changed result and the focused
+pass in `proof-simplification` for new and affected proofs. The driver integrates
+their edits and owns the commit and push.
+
 | Task | Specialist and boundary |
 |---|---|
 | Turn ledgers/notes into a clean, self-contained mathematical paper | `ledger-to-journal-writeup`; audit proof contracts, collapse one-use lemmas, prune superseded modules |

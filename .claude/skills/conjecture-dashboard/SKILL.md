@@ -86,3 +86,13 @@ ResearchTools checkout with the same campaign paths. This command uses the
 Mistral SDK and `MISTRAL_API_KEY` to generate and attach a versioned MP3.
 Preserve the existing `audio` attachment during ordinary dashboard updates,
 including when the dashboard version advances.
+
+## Campaign rounds
+
+Reconcile the tree with the driver's [consolidated manuscript](../honest-conjecture-resolution/references/state-compression.md#consolidate-each-result).
+Merge superseded nodes, preserve sharper exceptions and redirect proof links.
+During a theory detour explain the side question's independent value and keep
+the original conjecture and its exact obstacle visible. Distinguish proved
+applications from possible future uses. Skip unchanged views. Return changed
+sources and rendered HTML to the driver for the
+[round commit and push](../honest-conjecture-resolution/references/reporting-and-artifacts.md#finish-every-campaign-round).

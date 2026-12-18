@@ -15,6 +15,17 @@ a polished chronological diary. Keep historical routes and old labels out of
 main prose unless a short remark clarifies why a hypothesis or obstruction is
 needed.
 
+## Incremental Pass For Each Campaign Result
+
+Follow the driver's [manuscript scan](../honest-conjecture-resolution/references/state-compression.md#consolidate-each-result).
+Read the affected sections as if writing the paper today. Put the strongest
+justified statement where the reader needs it, merge overlapping arguments,
+and remove obsolete claims from the introduction, comparisons and conclusion
+as well as the proofs. Keep any sharper or incomparable parts explicit.
+Repair labels, citations and examples. Pass the revised proofs to
+`proof-simplification` and return the integrated edits to the driver.
+Use the full conversion below when the paper's organization needs rebuilding.
+
 ## Conversion Workflow
 
 Work in short passes (freeze source -> theorem graph -> definitions -> proof

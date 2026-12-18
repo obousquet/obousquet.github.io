@@ -46,19 +46,29 @@ proved every acyclic graph is 2-colorable (2-coloring each component by distance
 parity from a root), while a triangle needs 3 colors; the open question is
 whether excluding all odd cycles characterizes 2-colorability [proof link]."
 
-## Consolidation, Subsumption & Hygiene
+## Finish Every Campaign Round
 
-- Rewrite summaries in place and replace superseded results rather than stacking
-  round-by-round history.
-- When a general theorem subsumes special cases, prune or archive the old leaves
-  (retaining aliases in the ledger's result map so nothing is rediscovered) and
-  strip per-iteration chronological tallies from dashboards and writeups.
-- Keep research artifacts and builds synchronized only when claims change:
-  - Compile key `.tex` files with SyncTeX (`latexmk -pdf -synctex=1 main.tex`),
-    keeping `.synctex.gz` untracked; do **not** generate standing `.tex`-to-HTML
-    pages.
-  - Regenerate `dashboard.html` whenever `*dashboard*.json` changes; check
-    integrity with `render_conjecture_dashboard.py --check`.
-  - When committing and pushing checkpoints, include updated tracked PDFs and
-    regenerated dashboard HTML together with the source edits. Commit shared
-    literature packets and index updates in the library's owning repository.
+The driver owns this step once per iteration, including rounds with only a
+negative finding or a cleanup. Respect explicit user limits such as local-only
+work. Standalone reviews and read-only assignments do not trigger publication.
+
+1. After [consolidation](state-compression.md#consolidate-each-result), update
+   the ledger in place and repair affected result records, inventories and links.
+   Rebuild changed TeX targets with `latexmk -pdf -synctex=1 main.tex` even for
+   proof-only edits. Check references and the rendered proof. Leave SyncTeX
+   files untracked. Use `conjecture-dashboard` when displayed content or links
+   change. Validate and regenerate HTML for changed manifests or included text.
+2. In each owning repository inspect the branch, upstream, outstanding commits,
+   working tree and staged diff. Stage only this round's changes, including
+   tracked PDFs with source and dashboard HTML with its inputs. Keep shared
+   packets and indexes in their owning repository. Review the exact diff and
+   commit it. Preserve unrelated work, including previously staged edits.
+3. Push each round commit to its intended branch and verify the remote branch
+   contains it. Avoid empty commits and retries of already published work.
+   If a push would publish unrelated commits, the destination is ambiguous,
+   or a push fails, preserve the local work and report the specific blocker
+   and any unpushed commit. Never force-push or discard concurrent changes.
+4. In chat, after the mathematical summary and dashboard link, briefly say
+   what was simplified or retired, or why a candidate was retained. Give the
+   commit and verified push status per changed repository or say there were
+   no changes. Keep this operational detail out of the dashboard and paper.

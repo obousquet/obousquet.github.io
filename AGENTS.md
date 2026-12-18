@@ -99,3 +99,12 @@ records; the latter owns common source packets and source identity. Manuscripts,
 proofs, and experiments remain authoritative in their owning campaign. Update
 result records after substantive changes and derived views when displayed claims
 change. Do not rerun every skill or rebuild every artifact after each lemma.
+
+## Mathematical campaign rounds
+
+- Before the next campaign iteration, follow the driver's
+  [round contract](.claude/skills/honest-conjecture-resolution/SKILL.md#before-the-next-iteration).
+  Scan the manuscript for each changed result, consolidate superseded material
+  with `ledger-to-journal-writeup`, and reread new and affected proofs with
+  `proof-simplification`. Commit and push each round's scoped changes and verify
+  the remote, including when several rounds run in one turn.

@@ -1,6 +1,6 @@
 # Strategy Reviews, Pivots, And State Compression
 
-Use at route selection, plateaus, or checkpoints. Keep reviews inside the
+Use at route selection, plateaus, and result reviews. Keep reviews inside the
 existing ledger rather than creating a second tracking file.
 
 ## What Counts As Progress
@@ -49,7 +49,9 @@ Hair-splitting and special-case accretion are a top campaign failure mode:
 
 - **Before taking another special case** (or incrementing $n$, dimension, or
   branch order by 1): name the exact structural obstruction it resolves that a
-  uniform argument cannot yet handle.
+  uniform argument cannot yet handle. State which decision each outcome would
+  change. If neither would change the next step, skip the case and work on the
+  common obstruction. Cleanup and renaming do not reset the two-wave count.
 - **Census-to-principle rule:** unless complete finite coverage was explicitly
   requested or closes a proved finite reduction, freeze a census once it merely
   confirms small instances and extract the structural invariant, transfer lemma,
@@ -57,10 +59,30 @@ Hair-splitting and special-case accretion are a top campaign failure mode:
 - **2-wave freeze:** if **2 consecutive rounds or swarm waves** produce only
   special cases, local refinements, or micro-variants without closing the main
   implication, **stop casework** and pivot:
-  1. inspect the closest solved analogue or target dual directly;
-  2. assign red-team / adversary optimization to falsify the shared hypothesis;
-  3. use `alon-method` (external technique dictionary) or `theory-building`
-     (common structural law unifying existing partial cases).
+  - Inspect the closest solved analogue or target dual directly.
+  - Look for adversaries that falsify the shared hypothesis.
+  - Import a technique with `alon-method` or seek a law unifying the cases.
+  - Explore a related question with independent mathematical value.
+
+## Pursue A Related Question
+
+Look for a surprising feature shared by failed proofs, a construction that
+works beyond its intended setting, or a counterexample suggesting a new
+question. Compare its potential with the direct routes. A further partition
+of the same cases needs the same justification as before.
+
+If the detour is promising and within scope, keep the exact stalled implication
+and best known inputs in the existing ledger. State the side question, why
+others might care, and a first test of its reach. Use
+[theory-building](../../theory-building/SKILL.md#related-questions-and-independent-results)
+to explore it. A route back may be unknown.
+
+At each natural milestone, ask both what the theory now explains independently
+and whether a new tool applies to the parked implication. If it does, test
+the hypotheses on the original objects and identify the remaining gap.
+Otherwise continue on independent merit, propose a separate paper, or park
+the detour if it has drifted back into enumeration. Keep the original question
+available for later work even if the theory becomes the main contribution.
 
 ## Cumulative Route Review & Short Problem-Packet Restart
 
@@ -87,14 +109,28 @@ quantifiers, definitions & strongest proved facts, distinguishing positive/negat
 examples, links to owners, exact remaining implication), design fresh routes from
 the target or solved analogue, then cross-check against archived failures.
 
-## Checkpoint Subsumption & Pruning
+## Consolidate Each Result
 
-At every meaningful milestone and before writing up:
-
-- Whenever a unified or stronger theorem is proved, **remove or archive** every
-  lemma, module, and dashboard leaf it subsumes; merge redundant files around
-  common principles instead of keeping every historical stepping stone live.
-- Strip per-iteration chronological counters (e.g., "added in wave 12 / step 7")
-  from summaries and dashboards; show clean baseline-vs-current state instead.
-- Keep delegation aligned with [swarm-coordination.md](swarm-coordination.md)
-  and record outputs using [reporting-and-artifacts.md](reporting-and-artifacts.md).
+- **Decide what belongs in the paper.** A result should advance the argument,
+  offer independent mathematics, or teach something essential. Keep diagnostic
+  cases and failed routes searchable in the existing ledger. If there is no
+  manuscript, consolidate the authoritative notes without creating a paper.
+- **Scan beyond the edited section.** Search the entire active draft, included
+  files and companion proofs by statement, aliases, hypotheses and labels.
+  Trace dependencies both ways. Which old arguments now follow immediately?
+  Which parallel proofs could share a lemma? Read the matches and their callers.
+- **Check the implication before deleting.** Derive the old conclusion from
+  the new theorem under the old assumptions, including constants, endpoints,
+  effective witnesses and proof status. Check that the new proof does not
+  depend on the result being replaced. For example, a bound for all graphs
+  with twice the constant leaves a sharper bound for trees worth preserving.
+  After a correction, recheck every dependent claim.
+- **Edit in place.** Keep one authoritative proof, reduce useful specializations
+  to short corollaries or examples, and remove redundant sections, unused
+  notation and chronological scaffolding. Preserve distinct methods when their
+  extra value is clear. Redirect references and retain old names with a pointer
+  to the replacement in the result map. If coverage is uncertain, keep the
+  proof and identify the precise unresolved implication.
+- At a route review or two-wave freeze, also reread the outline as a whole.
+  Consolidate accumulated variants around the strongest justified principles
+  before extending the draft. Keep independent theory visible on its own merits.

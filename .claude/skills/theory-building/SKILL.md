@@ -34,6 +34,25 @@ for technical patterns and stage anchors.
 - **Test cross-problem leverage.** Check whether a proposed internal object or
   central theorem attacks a second problem outside the originating narrow prompt.
 
+## Related Questions And Independent Results
+
+When a conjecture resists repeated special cases, ask which phenomenon
+deserves a theory of its own. For example, if proofs keep gluing graphs
+along different boundaries, ask which information about a boundary determines
+whether a coloring extends after *any* admissible gluing. Try to prove a
+composition law or exhibit two pieces that the proposed information fails
+to distinguish. Either outcome can guide a theory beyond the initial family.
+
+Periodically review unexpected results, even during a successful direct
+attack. Look for an independent question, a theorem or method that answers
+it, and an example showing its reach. Compare with prior work before claiming
+novelty. If these form a coherent contribution, propose a separate paper
+with its central claim, evidence and open obligations. If the idea is earlier
+stage, propose a distinct exploration with a decisive next test. Keep only
+the material needed by the original paper there, with a precise reference
+to any result it uses. Return useful tools to the driver for testing against
+the original obstacle.
+
 ## 1. Territory, Closure, And Foundations
 
 Start from concrete objects, neighboring phenomena, and extremal/boundary cases

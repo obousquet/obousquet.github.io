@@ -20,6 +20,20 @@ and retains status authority; return simplified arguments, failed-shortcut
 obstructions, verified dependencies, and any discovered hypothesis changes to
 that driver. A standalone manuscript or proof needs no campaign machinery.
 
+## Focused Pass Before The Next Campaign Iteration
+
+Reread the finished proof from statement to conclusion, including earlier
+arguments the result may shorten. Identify the essential idea and test the
+most promising removal or merger of a hypothesis check, auxiliary object,
+case split or intermediate lemma. Try applying the new result directly where
+older proofs reconstruct it. Check for circular dependencies.
+
+Implement genuine improvements and reread the resulting proof against the
+original statement and downstream uses. If a gap appears, flag affected claims
+for repair or downgrade. If the simplest clear proof is already in place, stop.
+Keep only reusable obstructions in existing notes. Reserve the full sequence
+below for harder refactors. Return edits to the driver for the round build and push.
+
 ## Directness, Not Code-Golfing
 
 Refactoring a proof is an iterative mathematical workflow, not cosmetic prose
