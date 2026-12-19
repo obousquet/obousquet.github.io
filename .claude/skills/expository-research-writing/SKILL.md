@@ -29,6 +29,47 @@ targeting a mathematically literate reader outside the immediate subfield.
   technical proofs/appendices (third pass). Move long technical bulk to
   appendices when it interrupts the narrative arc.
 
+## Write the mathematics directly
+
+Before delivering new or revised exposition, **rewrite a representative
+passage without its local terminology**. Include the most vocabulary-heavy
+definition or claim. A label can be defined, used consistently and repeated
+throughout a note yet still make the argument harder to understand.
+
+1. **Find hidden definitions.** Read headings, introductory prose, examples,
+   statements and captions. Look for ordinary words doing technical work,
+   including words inherited from earlier drafts. Ask what the reader must
+   remember to understand each noun or verb. Inspect clusters together.
+2. **State the objects and operations.** What set is quantified over? What
+   does the function take and return? Which entries must agree? What changes,
+   what stays fixed, and what quantity is minimized? Rewrite the sentence
+   with the relevant answers. Preserve hypotheses, quantifier order and units.
+   Use plain language alongside notation. Avoid replacing a string of names
+   with a string of unexplained symbols.
+3. **Compare the two readings.** Prefer the direct version whenever it is
+   as clear or clearer. Keep a coined term only if it captures a recurring
+   distinction that a standard term or short description cannot convey as
+   clearly. Repetition caused by the author's own naming scheme is weak
+   evidence. Keep established technical uses precise and ordinary prose natural.
+4. **Apply the decision throughout the assigned text.** Rewrite connected
+   passages, including earlier introductions, headings, tables, figure labels
+   and summaries. Remove obsolete definitions. Search for surviving variants
+   and reread the edited passage without the glossary. A reader should be able
+   to say what is given, what is sought and what the result asserts. If the
+   scope is review only, supply concrete replacement prose instead of editing.
+
+For example, “The profile records the cheapest witness for each observation”
+may conflate a minimum with a matrix attaining it. If the calculation returns
+values, write “Given an integer matrix and prescribed row and column sums,
+what is the smallest number of entries we must change to attain those sums?”
+If the algorithm also returns a minimizing matrix, say so separately. Check the source before choosing.
+
+Treat words such as *record*, *profile*, *observation*, *witness*, *repair*,
+*price*, *description*, *cost*, *decision*, *answer* and *reconstruction* as
+prompts to inspect meaning. For example, “reconstruct the matrix from its row
+sums” states an operation. “The reconstruction stage repairs the record”
+leaves the reader to infer both the operation and its input.
+
 ## Paper & Theorem Architecture
 
 1. **Motivation and landscape:** state the question, why it matters, and how it
@@ -57,7 +98,8 @@ targeting a mathematically literate reader outside the immediate subfield.
   skimming only the intro, theorem statements, and roadmaps?
 - Is every central symbol defined before use, backed by at least one worked
   example, and positioned cleanly against cited prior work?
-- Are limitations explicit and all informal terms replaced by formal prose?
+- Can the reader identify the objects and operations without translating
+  local labels? Are limitations explicit?
 
 When this skill conflicts with terse brevity, favor reader orientation and place
 routine technical bulk in appendices; use `proof-simplification` when proofs

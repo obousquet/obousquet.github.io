@@ -95,6 +95,12 @@ including when the dashboard version advances.
   papers, dashboards, and round summaries.
 Check headings, nodes and summaries for competing names before defining terms.
 
+Before rendering, [write the mathematics directly](../expository-research-writing/SKILL.md#write-the-mathematics-directly).
+Read the opening and changed nodes with definition links closed. Rewrite
+any sentence that requires translating a chain of local terms to identify
+the objects and the claim. Check headings, tables and linked text too.
+A glossary entry or a successful renderer check cannot settle this question.
+
 ## Campaign rounds
 
 Reconcile the tree with the driver's [consolidated manuscript](../honest-conjecture-resolution/references/state-compression.md#consolidate-each-result).

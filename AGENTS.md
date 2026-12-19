@@ -115,3 +115,7 @@ change. Do not rerun every skill or rebuild every artifact after each lemma.
   for a genuinely recurring concept that lacks a suitable standard name. State one-off conditions
   directly. Reserve illustrative names for concrete examples. Use one name per object throughout
   papers, dashboards, and round summaries.
+- Before delivering exposition, including pedagogical notes,
+  [write the mathematics directly](.claude/skills/expository-research-writing/SKILL.md#write-the-mathematics-directly).
+  Rewrite the densest passage without local labels, even familiar words that
+  have been defined and reused. Carry clearer wording throughout the assigned text.

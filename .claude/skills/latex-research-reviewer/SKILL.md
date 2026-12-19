@@ -40,6 +40,11 @@ review-and-implement revision passes for single papers or companion series.
 ### Terminology & Jargon Audit
 Run this systematically across abstracts, intros, tables, headings, and proofs
 (both `.tex` source and extracted PDF text):
+- For a terminology audit, [write the mathematics directly](../expository-research-writing/SKILL.md#write-the-mathematics-directly).
+  Inspect ordinary nouns used as technical labels, even if already defined.
+  Show a representative before-and-after passage and explain any disputed
+  term retained. In editing mode, apply the changes throughout the assigned
+  document and check for surviving variants. A list of terms alone is incomplete.
 - Check that each object has one name throughout. Prefer standard vocabulary
   after checking definitions. Flag new terms without a recurring mathematical
   use and illustrative names applied outside concrete examples. Check one-off
@@ -52,7 +57,7 @@ Run this systematically across abstracts, intros, tables, headings, and proofs
   unless formally standard and defined; replace with concrete math (`reduction`,
   `induction step`, `remaining lemma`).
 - **Classify recurring technical labels:** (1) *standard & exact* (keep; gloss if
-  cross-field), (2) *ordinary English* (keep), (3) *nonstandard shorthand*
+  cross-field), (2) *ordinary English* (keep when used in its everyday sense), (3) *nonstandard shorthand*
   (replace with standard term or explicit data), (4) *overloaded false friend*
   (e.g., `slice`, `locus`, `endpoint`, `transport`, `lift`, `fiber`, `profile`,
   `scale`, `regime` used outside standard meaning—fix immediately), (5)

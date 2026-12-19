@@ -120,7 +120,10 @@ The longer review intervals above govern strategy only.
 2. Use [proof-simplification](../proof-simplification/SKILL.md) to reread
    each new or revised proof and affected earlier proofs. Apply and verify
    sound shortcuts. Resolve gaps or downgrade the claim before relying on it.
-3. Check terminology across the manuscript, dashboard and chat summary.
+3. Before reporting, [write the mathematics directly](../expository-research-writing/SKILL.md#write-the-mathematics-directly).
+   Test the densest changed passage without its local labels and apply the
+   clearer wording across the affected manuscript, teaching notes, dashboard
+   and chat summary. Include inherited terms, even if consistently defined.
    Prefer standard mathematical vocabulary. Coin a term only for a genuinely
    recurring concept without a suitable standard name. Reserve illustrative
    names for concrete examples. Use one name per object across all three.

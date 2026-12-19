@@ -31,6 +31,13 @@ Keep one name per object from the first intuitive explanation through the formal
 definition and appendix. When revisiting a concept, vary the explanation while
 keeping its name fixed.
 
+For every pedagogical note, including Markdown and interactive guides,
+[write the mathematics directly](../expository-research-writing/SKILL.md#write-the-mathematics-directly). At the transition from a running example to
+a general result, rewrite the result without the story's vocabulary. Try
+reading it before the example. Can a reader identify the sets, maps and
+claim? Carry clearer wording through the guide, including navigation text,
+controls and worked solutions. Keep the concrete story where it helps.
+
 ## 1. Macro-Architecture: Story as a Logical Engine
 
 - **One grand quest + recurring protagonist objects:** Declare the destination

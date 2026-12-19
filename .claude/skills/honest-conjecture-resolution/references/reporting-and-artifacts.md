@@ -24,7 +24,13 @@ Every round summary and dashboard executive overview (`goal`, `honest_assessment
 `latest_progress`) must be intelligible to a mathematician who has not read
 earlier rounds:
 
-Before reporting, compare the definitions behind the names in the draft and
+First [write the mathematics directly](../../expository-research-writing/SKILL.md#write-the-mathematics-directly).
+In a summary, replace vague descriptions of actions with the exact result.
+For instance, “the repair cost fell” leaves the reader guessing. If proved,
+say “we reduced the number of entries that must change from six to four.”
+Distinguish a better upper bound from an exact minimum.
+
+Then compare the definitions behind the names in the draft and
 the latest round. Where they agree, choose one standard term and use it
 consistently, including in headings and tables. Keep historical aliases in
 the searchable ledger. Where hypotheses differ, state the distinction.
