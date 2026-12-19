@@ -87,6 +87,14 @@ Mistral SDK and `MISTRAL_API_KEY` to generate and attach a versioned MP3.
 Preserve the existing `audio` attachment during ordinary dashboard updates,
 including when the dashboard version advances.
 
+## Mathematical vocabulary
+
+- Prefer standard mathematical vocabulary whenever it fits the definition. Coin a term only
+  for a genuinely recurring concept that lacks a suitable standard name. State one-off conditions
+  directly. Reserve illustrative names for concrete examples. Use one name per object throughout
+  papers, dashboards, and round summaries.
+Check headings, nodes and summaries for competing names before defining terms.
+
 ## Campaign rounds
 
 Reconcile the tree with the driver's [consolidated manuscript](../honest-conjecture-resolution/references/state-compression.md#consolidate-each-result).

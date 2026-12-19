@@ -20,6 +20,10 @@ targeting a mathematically literate reader outside the immediate subfield.
   background cleanly before using them.
 - **Standard mathematical prose:** keep intuition rigorous and subordinate to
   formal statements; avoid internal campaign nicknames and vague process jargon.
+- **One name per object.** Prefer the standard term when its definition matches.
+  Coin a term only for a genuinely recurring concept without a suitable name.
+  State a one-off condition directly. Reserve illustrative names for concrete
+  examples. Use the same term in the abstract, statements, proofs and figures.
 - **Progressive disclosure:** give readers three entry points—quick conceptual
   idea (first pass), theorem-and-roadmap architecture (second pass), and full
   technical proofs/appendices (third pass). Move long technical bulk to

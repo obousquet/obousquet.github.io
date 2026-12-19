@@ -22,6 +22,15 @@ Tales* and *Fearless Symmetry*.
 - Use `ledger-to-journal-writeup` for converting campaign proof ledgers into
   journal papers.
 
+## Vocabulary
+
+Use standard mathematical vocabulary whenever possible. Introduce a new term
+only for a genuinely recurring concept with no suitable standard name. Describe
+a one-off property directly. Reserve illustrative names for concrete examples.
+Keep one name per object from the first intuitive explanation through the formal
+definition and appendix. When revisiting a concept, vary the explanation while
+keeping its name fixed.
+
 ## 1. Macro-Architecture: Story as a Logical Engine
 
 - **One grand quest + recurring protagonist objects:** Declare the destination

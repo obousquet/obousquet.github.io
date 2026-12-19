@@ -120,7 +120,11 @@ The longer review intervals above govern strategy only.
 2. Use [proof-simplification](../proof-simplification/SKILL.md) to reread
    each new or revised proof and affected earlier proofs. Apply and verify
    sound shortcuts. Resolve gaps or downgrade the claim before relying on it.
-3. [Close every round](references/reporting-and-artifacts.md#finish-every-campaign-round),
+3. Check terminology across the manuscript, dashboard and chat summary.
+   Prefer standard mathematical vocabulary. Coin a term only for a genuinely
+   recurring concept without a suitable standard name. Reserve illustrative
+   names for concrete examples. Use one name per object across all three.
+4. [Close every round](references/reporting-and-artifacts.md#finish-every-campaign-round),
    including unsuccessful attempts. Sync affected artifacts, commit and push
    the round's changes, and verify the push. Report the mathematics, remaining
    gap, consolidation outcome, Git status and public dashboard link when configured.

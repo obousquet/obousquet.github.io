@@ -40,6 +40,10 @@ review-and-implement revision passes for single papers or companion series.
 ### Terminology & Jargon Audit
 Run this systematically across abstracts, intros, tables, headings, and proofs
 (both `.tex` source and extracted PDF text):
+- Check that each object has one name throughout. Prefer standard vocabulary
+  after checking definitions. Flag new terms without a recurring mathematical
+  use and illustrative names applied outside concrete examples. Check one-off
+  labels too, even when the author supplied a definition.
 - Enforce **first-use & definition adequacy**: no undefined symbols or acronyms
   in abstracts/intro/tables; pair informal glosses with exact formulas, domains,
   and normalizations matching the later proof.

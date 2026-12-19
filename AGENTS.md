@@ -108,3 +108,10 @@ change. Do not rerun every skill or rebuild every artifact after each lemma.
   with `ledger-to-journal-writeup`, and reread new and affected proofs with
   `proof-simplification`. Commit and push each round's scoped changes and verify
   the remote, including when several rounds run in one turn.
+
+## Mathematical vocabulary
+
+- Prefer standard mathematical vocabulary whenever it fits the definition. Coin a term only
+  for a genuinely recurring concept that lacks a suitable standard name. State one-off conditions
+  directly. Reserve illustrative names for concrete examples. Use one name per object throughout
+  papers, dashboards, and round summaries.

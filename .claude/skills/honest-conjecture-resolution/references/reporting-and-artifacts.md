@@ -24,6 +24,13 @@ Every round summary and dashboard executive overview (`goal`, `honest_assessment
 `latest_progress`) must be intelligible to a mathematician who has not read
 earlier rounds:
 
+Before reporting, compare the definitions behind the names in the draft and
+the latest round. Where they agree, choose one standard term and use it
+consistently, including in headings and tables. Keep historical aliases in
+the searchable ledger. Where hypotheses differ, state the distinction.
+Write one-off conditions out directly and keep example names local to their
+examples. A new term needs a recurring mathematical use beyond its definition.
+
 1. **Explain the math before naming it.** State the objects, question, and
    essential hypotheses plainly first; define campaign-specific symbols/terms at
    first use or replace private process labels (`gate`, `package`, `odometer`)

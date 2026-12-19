@@ -49,7 +49,9 @@ smoothing prose before contracts stabilize:
    normalization, degenerate cases, and validity/failure criteria near first use
    instead of campaign nicknames (`packet`, `gate`, `row`, `holonomy`). Apply
    the *deletion test*: if a coined name just shortens a short formula or
-   condition list, inline the condition instead. Keep one global name per object.
+   condition list, inline the condition instead. Prefer standard vocabulary.
+   Coin a term only for a recurring concept lacking a suitable name. Reserve
+   illustrative names for concrete examples. Keep one global name per object.
 4. **Audit proof contracts.** For every nontrivial step make explicit what the
    reduction transfers, which finite universe or support is fixed, what certifies
    any quotient, how every failure/minimal-counterexample exit closes, and where
