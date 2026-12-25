@@ -22,6 +22,8 @@ Read the affected sections as if writing the paper today. Put the strongest
 justified statement where the reader needs it, merge overlapping arguments,
 and remove obsolete claims from the introduction, comparisons and conclusion
 as well as the proofs. Keep any sharper or incomparable parts explicit.
+Check for [banned mathematical jargon](../expository-research-writing/SKILL.md#banned-mathematical-jargon)
+even when the ledger defines the term. Rewrite unsupported uses in the paper.
 When several ledger terms occur together, [write the mathematics directly](../expository-research-writing/SKILL.md#write-the-mathematics-directly).
 Replace the whole explanation where needed, including terms inherited from the
 original draft. Repair labels, citations and examples. Pass the revised proofs to

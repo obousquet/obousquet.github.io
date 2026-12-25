@@ -31,6 +31,10 @@ Keep one name per object from the first intuitive explanation through the formal
 definition and appendix. When revisiting a concept, vary the explanation while
 keeping its name fixed.
 
+Check for [banned mathematical jargon](../expository-research-writing/SKILL.md#banned-mathematical-jargon) throughout.
+An example's literal vocabulary must not become a name for a mathematical
+object merely because the example recurs.
+
 For every pedagogical note, including Markdown and interactive guides,
 [write the mathematics directly](../expository-research-writing/SKILL.md#write-the-mathematics-directly). At the transition from a running example to
 a general result, rewrite the result without the story's vocabulary. Try

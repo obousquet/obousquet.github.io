@@ -95,6 +95,10 @@ including when the dashboard version advances.
   papers, dashboards, and round summaries.
 Check headings, nodes and summaries for competing names before defining terms.
 
+Check all displayed text for [banned mathematical jargon](../expository-research-writing/SKILL.md#banned-mathematical-jargon),
+including titles, captions and glossary entries. Remove unsupported uses
+before adding definitions or links.
+
 Before rendering, [write the mathematics directly](../expository-research-writing/SKILL.md#write-the-mathematics-directly).
 Read the opening and changed nodes with definition links closed. Rewrite
 any sentence that requires translating a chain of local terms to identify

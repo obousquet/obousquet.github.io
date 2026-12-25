@@ -124,6 +124,9 @@ The longer review intervals above govern strategy only.
    Test the densest changed passage without its local labels and apply the
    clearer wording across the affected manuscript, teaching notes, dashboard
    and chat summary. Include inherited terms, even if consistently defined.
+   Check every occurrence of [banned mathematical jargon](../expository-research-writing/SKILL.md#banned-mathematical-jargon)
+   across those texts, including unchanged passages within scope. Rewrite
+   each mathematical use unless its exact meaning is established in the field.
    Prefer standard mathematical vocabulary. Coin a term only for a genuinely
    recurring concept without a suitable standard name. Reserve illustrative
    names for concrete examples. Use one name per object across all three.

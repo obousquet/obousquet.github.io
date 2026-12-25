@@ -45,6 +45,9 @@ Run this systematically across abstracts, intros, tables, headings, and proofs
   Show a representative before-and-after passage and explain any disputed
   term retained. In editing mode, apply the changes throughout the assigned
   document and check for surviving variants. A list of terms alone is incomplete.
+- Audit every occurrence of [banned mathematical jargon](../expository-research-writing/SKILL.md#banned-mathematical-jargon).
+  For each mathematical use, verify the established meaning in context or
+  give a precise replacement. Apply replacements in editing mode and rescan.
 - Check that each object has one name throughout. Prefer standard vocabulary
   after checking definitions. Flag new terms without a recurring mathematical
   use and illustrative names applied outside concrete examples. Check one-off

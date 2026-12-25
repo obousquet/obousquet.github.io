@@ -64,11 +64,40 @@ values, write “Given an integer matrix and prescribed row and column sums,
 what is the smallest number of entries we must change to attain those sums?”
 If the algorithm also returns a minimizing matrix, say so separately. Check the source before choosing.
 
-Treat words such as *record*, *profile*, *observation*, *witness*, *repair*,
-*price*, *description*, *cost*, *decision*, *answer* and *reconstruction* as
+Apply the [ban on mathematical jargon](#banned-mathematical-jargon) throughout
+the assigned text, even when a local term passes the comparison above.
+
+Treat other words such as *record*, *profile*, *observation*, *witness*,
+*description*, *cost*, *decision*, *answer* and *reconstruction* as
 prompts to inspect meaning. For example, “reconstruct the matrix from its row
 sums” states an operation. “The reconstruction stage repairs the record”
 leaves the reader to infer both the operation and its input.
+
+### Banned mathematical jargon
+
+**Ban** *price*, *marked*, *shore*, *charged*, *repair*, *pay*, *payment*,
+*retained*, *descent* and *choice* when naming or describing mathematical
+objects, quantities or operations. This includes verbs, inflections and
+compounds. The only exception is a precise, established mathematical use
+of that expression in the relevant field.
+
+- Search the entire assigned text case-insensitively, including inherited
+  prose, titles, diagrams, tables and glossary entries. Check variants such
+  as *prices*, *charging*, *paid*, *repairs* and *choices*. Read each in context.
+- For each mathematical use, identify the standard concept and verify that
+  its meaning here agrees. For example, a *descent* of a permutation is an
+  index $i$ with $\pi(i)>\pi(i+1)$. That convention does not justify calling
+  an arbitrary reduction a “descent”. The *axiom of choice* is standard.
+  Calling a feasible vector a “choice” throughout a paper is insufficiently
+  precise. A local definition, repeated use or glossary entry never suffices.
+- If unsure, check an appropriate mathematical reference or rewrite directly.
+  State the actual set, map, inequality or modification. For example, if
+  the claim is a counting bound, replace “each marked vertex pays for two
+  repairs” with “each vertex in $S$ is incident to at most two deleted edges”
+  only after checking that this is the intended bound.
+- Search again after editing. Leave ordinary prose and literal details of
+  concrete examples alone when they carry no mathematical meaning. Preserve
+  exact quotations, cited titles and link targets.
 
 ## Paper & Theorem Architecture
 

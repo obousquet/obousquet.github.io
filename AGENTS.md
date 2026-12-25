@@ -115,6 +115,14 @@ change. Do not rerun every skill or rebuild every artifact after each lemma.
   for a genuinely recurring concept that lacks a suitable standard name. State one-off conditions
   directly. Reserve illustrative names for concrete examples. Use one name per object throughout
   papers, dashboards, and round summaries.
+- **Banned mathematical jargon.** Do not use *price*, *marked*, *shore*, *charged*,
+  *repair*, *pay*, *payment*, *retained*, *descent* or *choice* (including inflections
+  and compounds) to name or describe mathematical objects, quantities or operations
+  unless the exact use has a precise, established meaning in the relevant field.
+  A local definition, repeated use or a glossary entry cannot create an exception.
+  [Check every occurrence](.claude/skills/expository-research-writing/SKILL.md#banned-mathematical-jargon)
+  in the assigned text, including headings, figures, dashboards and chat summaries.
+
 - Before delivering exposition, including pedagogical notes,
   [write the mathematics directly](.claude/skills/expository-research-writing/SKILL.md#write-the-mathematics-directly).
   Rewrite the densest passage without local labels, even familiar words that
