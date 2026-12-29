@@ -138,6 +138,13 @@ honest by relocating bulk rather than deleting edge cases or hypotheses:
   terms from a fresh concrete angle right before heavy use—and humane breathers
   before dense conceptual turns.
 
+Run the [revision check](../expository-research-writing/references/prose-audit.md#before-accepting-a-revision).
+Before the next abstraction, vary one feature of a running example and show
+what the old formulation cannot explain. Skip the variation when the need
+is already evident.
+Remove redundant announcements and replace lists of references with the
+reasoning they support. Keep the references needed to check the argument.
+
 ## 4. Revision Checklist
 
 - Do 1–3 concrete protagonist objects recur across the narrative, and does a

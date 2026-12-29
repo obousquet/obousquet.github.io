@@ -96,6 +96,14 @@ and check that it exercises the claimed step. For each assertion that an
 assumption is necessary, verify that the example violates the conclusion
 while meeting the other hypotheses. Flag essential reasoning left in remarks.
 
+Use the [revision check](../expository-research-writing/references/prose-audit.md#before-accepting-a-revision).
+For long papers, sample passages with `python3 scripts/math_prose.py --audit paper.pdf`
+and inspect an unflagged proof too. In review mode, report each confirmed
+problem with its location, missing inference or unclear referent, and a
+proposed revision. A legitimate technical use needs no warning.
+Remove redundant announcements and replace lists of references with the
+reasoning they support. Keep the references needed to check the argument.
+
 ### Rendered Presentation
 - Compile with SyncTeX (`latexmk -pdf -synctex=1 main.tex`), scan logs for
   undefined citations/references, multiply defined labels, and overfull boxes,

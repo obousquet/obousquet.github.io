@@ -116,10 +116,12 @@ change. Do not rerun every skill or rebuild every artifact after each lemma.
   directly. Reserve illustrative names for concrete examples. Use one name per object throughout
   papers, dashboards, and round summaries.
 - **Banned mathematical jargon.** Do not use *price*, *marked*, *shore*, *charged*,
-  *repair*, *pay*, *payment*, *retained*, *descent* or *choice* (including inflections
+  *repair*, *pay*, *payment*, *retained*, *descent*, *boundary* or *choice* (including inflections
   and compounds) to name or describe mathematical objects, quantities or operations
   unless the exact use has a precise, established meaning in the relevant field.
-  A local definition, repeated use or a glossary entry cannot create an exception.
+  Check the object and operation in each occurrence. A topological boundary is
+  standard. If “boundary” means the largest parameter covered by a proof,
+  give that parameter and the inequality instead. A local definition, repeated use or a glossary entry cannot create an exception.
   [Check every occurrence](.claude/skills/expository-research-writing/SKILL.md#banned-mathematical-jargon)
   in the assigned text, including headings, figures, dashboards and chat summaries.
 
@@ -135,6 +137,13 @@ change. Do not rerun every skill or rebuild every artifact after each lemma.
 - Begin the introduction with the problem and motivation before the specialized setup.
   Define each mathematical term and symbol before relying on it. Assume the reader may
   have skipped the abstract. Explain the previous limitation and how the main result changes it.
+
+- [Check for formulaic prose](.claude/skills/expository-research-writing/references/prose-audit.md).
+  Replace empty praise, repeated previews and claims of obviousness with the
+  actual comparison or inference. Before accepting a major definition or lemma,
+  hide its statement and check whether the preceding text makes its purpose
+  clear. Explain any missing link in the source when editing. Never infer
+  authorship from prose statistics.
 
 ### Writing proofs
 - Explain why the decisive step works and what suggested it. Use a small example

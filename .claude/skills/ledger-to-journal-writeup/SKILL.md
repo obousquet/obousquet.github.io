@@ -71,6 +71,10 @@ smoothing prose before contracts stabilize:
    inventories if tracked, and commit source plus generated outputs together when
    repo policy tracks PDFs.
 
+After removing chronological material, [check the transitions](../expository-research-writing/references/prose-audit.md#before-accepting-a-revision).
+At each new junction, explain what the preceding result supplies and which
+hypothesis or estimate still needs proof if the connection is unclear.
+
 After consolidation, run the [opening review](../expository-research-writing/SKILL.md#abstract-and-introduction). Rebuild both
 openings from the surviving main argument. Remove chronological inventories
 and check that moving or deleting lemmas left no term used before its definition.

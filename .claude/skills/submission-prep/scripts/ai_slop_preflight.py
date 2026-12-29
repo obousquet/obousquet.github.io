@@ -36,16 +36,16 @@ class Pattern:
 
 PATTERNS = [
     Pattern("BLOCK", "conversation residue", re.compile(r"\b(as an ai language model|i cannot|i can't|i apologize|i'm sorry)\b", re.I), "remove assistant/persona text"),
-    Pattern("BLOCK", "chat handoff", re.compile(r"\b(let me know if|would you like me to|here(?:'s| is) (?:a|the)|sure[,!])\b", re.I), "rewrite as manuscript prose"),
-    Pattern("BLOCK", "placeholder", re.compile(r"\b(TODO|TBD|FIXME|lorem ipsum|placeholder|fill in|insert citation|citation needed)\b", re.I), "resolve before submission"),
-    Pattern("MAJOR", "unsupported superlative", re.compile(r"\b(state[- ]of[- ]the[- ]art|best known|optimal|sharp|well[- ]known|classical|standard)\b", re.I), "verify local citation support"),
-    Pattern("MAJOR", "generic ai prose", re.compile(r"\b(delves?|pivotal|realm|landscape|tapestry|intricate|nuanced|seamless|underscores?|robust framework|opens? (?:new )?avenues)\b", re.I), "replace by precise mathematical content"),
-    Pattern("MAJOR", "generic proof jargon", re.compile(r"\b(proof spine|proof package|proof debt|proof obligation|mechanism|stratum|sector|gate|assay|finite certificate|certificate|boundary)\b", re.I), "define precisely or replace"),
-    Pattern("MAJOR", "defensive metadiscourse", re.compile(r"\b(for completeness|all (?:details|proofs|implications|equivalences) (?:are|have been) proved|nothing (?:in|from) (?:the )?(?:appendix|archive)|no main result depends|not counted as (?:a )?contribution|not part of (?:the )?novelty claim)\b", re.I), "delete the assurance or state the necessary dependency directly"),
+    Pattern("BLOCK", "chat handoff", re.compile(r"\b(let me know if|would you like me to|here(?:'s| is) (?:a|your|the) (?:revised|updated) (?:latex|draft|version)|sure[,!]\s+i (?:can|will))\b", re.I), "rewrite as manuscript prose"),
+    Pattern("BLOCK", "placeholder", re.compile(r"\b(TODO|TBD|FIXME|lorem ipsum|placeholder|fill in (?:later|citation)|insert citation|citation needed)\b", re.I), "resolve before submission"),
+    Pattern("MAJOR", "claim to verify", re.compile(r"\b(state[- ]of[- ]the[- ]art|best known|optimal|sharp|well[- ]known)\b", re.I), "verify local citation support"),
+    Pattern("MINOR", "generic prose", re.compile(r"\b(delves?|pivotal|realm|landscape|tapestry|intricate|nuanced|seamless|underscores?|robust framework|opens? (?:new )?avenues)\b", re.I), "replace by precise mathematical content"),
+    Pattern("MAJOR", "generic proof jargon", re.compile(r"\b(proof spine|proof package|proof debt|proof obligation|gate|assay)\b", re.I), "define precisely or replace"),
+    Pattern("MAJOR", "defensive metadiscourse", re.compile(r"\b(all (?:details|proofs|implications|equivalences) (?:are|have been) proved|nothing (?:in|from) (?:the )?(?:appendix|archive)|no main result depends|not counted as (?:a )?contribution|not part of (?:the )?novelty claim)\b", re.I), "delete the assurance or state the necessary dependency directly"),
     Pattern("MAJOR", "promotional framing", re.compile(r"\b(important in its own right|independently (?:important|interesting|useful)|merits? (?:separate )?emphasis|distinctive feature|important example|reusable (?:argument|reduction|formulation|tool)|useful beyond|opens? (?:new )?avenues)\b", re.I), "replace by a precise theorem, comparison, or consequence"),
     Pattern("MAJOR", "apologetic terminology", re.compile(r"\b(descriptive phrase|descriptive terminology|the name describes|terminology (?:is )?introduced (?:here|in this (?:paper|manuscript)))\b", re.I), "introduce the term directly or use standard terminology"),
     Pattern("MAJOR", "possibly nonstandard operation label", re.compile(r"\btransference\b", re.I), "check whether the operation is more precisely called symmetrization, reduction, or duality"),
-    Pattern("MAJOR", "ai disclosure marker", re.compile(r"\b(ChatGPT|Claude|Gemini|Grok|GPT-?[0-9]|Codex|large language model|LLM)\b", re.I), "check disclosure/provenance treatment"),
+    Pattern("MINOR", "ai disclosure marker", re.compile(r"\b(ChatGPT|Claude|Gemini|Grok|GPT-?[0-9]|Codex|large language model|LLM)\b", re.I), "preserve accurate disclosures and verify provenance"),
 ]
 
 

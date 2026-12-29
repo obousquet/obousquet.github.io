@@ -38,8 +38,11 @@ submission is imminent, verify current venue/arXiv moderation rules online.
      agent-facing comments.
    - Replace undefined process/AI jargon (`proof spine`, `gate`, `pipeline`,
      `seamless`, `pivotal`, `delve`, etc.) with exact mathematics.
-   - Delete defensive assurances (`all details are proved here`, `for
-     completeness`, `not counted as a contribution`) and promotional framing
+   - Use the [prose audit](../expository-research-writing/references/prose-audit.md)
+     to inspect overloaded claims, repeated previews and the connection between
+     major lemmas. Verify revisions against the original statements. Scanner
+     hits alone do not block submission. Preserve disclosures.
+   - Remove empty assurances (`all details are proved here`, `not counted as a contribution`) and promotional framing
      (`important in its own right`, `reusable tool`, `merits emphasis`) in favor
      of explicit mathematical statements and sourced comparisons.
    - Introduce necessary notation directly (`We refer to ... as ...`) without

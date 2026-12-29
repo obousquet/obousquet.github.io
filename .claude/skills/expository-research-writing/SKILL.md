@@ -76,7 +76,7 @@ leaves the reader to infer both the operation and its input.
 ### Banned mathematical jargon
 
 **Ban** *price*, *marked*, *shore*, *charged*, *repair*, *pay*, *payment*,
-*retained*, *descent* and *choice* when naming or describing mathematical
+*retained*, *descent*, *boundary* and *choice* when naming or describing mathematical
 objects, quantities or operations. This includes verbs, inflections and
 compounds. The only exception is a precise, established mathematical use
 of that expression in the relevant field.
@@ -90,6 +90,15 @@ of that expression in the relevant field.
   an arbitrary reduction a “descent”. The *axiom of choice* is standard.
   Calling a feasible vector a “choice” throughout a paper is insufficiently
   precise. A local definition, repeated use or glossary entry never suffices.
+- Identify the referent in the sentence and compare it with the field's
+  definition. A standard word can still be misleading in a particular use.
+  Keep “boundary” for the topological boundary of a set. If it means where
+  the argument stops, give the last proved range and the first open case.
+  Preserve “charge” for a finitely additive measure when that convention
+  applies. A count assigned to a vertex needs its own justification.
+- When reviewing, distinguish established uses, ordinary language, and uses
+  that need verification. Check the surrounding definition or a field source
+  before alleging misuse. A keyword hit alone establishes nothing.
 - If unsure, check an appropriate mathematical reference or rewrite directly.
   State the actual set, map, inequality or modification. For example, if
   the claim is a counting bound, replace “each marked vertex pays for two
@@ -98,6 +107,21 @@ of that expression in the relevant field.
 - Search again after editing. Leave ordinary prose and literal details of
   concrete examples alone when they carry no mathematical meaning. Preserve
   exact quotations, cited titles and link targets.
+
+## Remove formulaic prose
+
+Apply the [revision check](references/prose-audit.md#before-accepting-a-revision)
+as you draft. Hide each major new definition or lemma and check whether the
+reader knows what it must accomplish. State the limitation of the simpler
+approach when it explains the next step. For long drafts, use
+`python3 scripts/math_prose.py --audit paper.pdf` to select further passages.
+
+Apply the [prose audit](references/prose-audit.md) to the densest paragraph
+and a section transition. Replace repeated previews and lists of lemma numbers
+with the mathematical reason one result leads to the next. Check claims of
+ease, importance and generality against the proof. Split competing conclusions
+while keeping each hypothesis attached. Preserve attribution and disclosures.
+Use statistics to find passages worth rereading, never to infer authorship.
 
 ## Abstract and introduction
 

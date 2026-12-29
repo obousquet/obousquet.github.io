@@ -134,6 +134,13 @@ The longer review intervals above govern strategy only.
    [opening review](../expository-research-writing/SKILL.md#abstract-and-introduction). Rewrite the abstract and introduction around the
    current question and answer. Keep minor round results out of the abstract.
 
+   Apply the [revision check](../expository-research-writing/references/prose-audit.md#before-accepting-a-revision)
+   to changed arguments before closing the round. Check the transition into
+   each major new lemma and where its conclusion is used. Correct the source
+   now if a reader cannot tell what the step contributes.
+   Remove redundant announcements and replace lists of references with the
+   reasoning they support. Keep the references needed to check the argument.
+
 4. [Close every round](references/reporting-and-artifacts.md#finish-every-campaign-round),
    including unsuccessful attempts. Sync affected artifacts, commit and push
    the round's changes, and verify the push. Report the mathematics, remaining
