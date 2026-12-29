@@ -154,6 +154,11 @@ and primary-source citations against the final text. Rebuild LaTeX with SyncTeX
 enabled (for example `latexmk -pdf -synctex=1 main.tex`) and check logs and
 rendered pages for undefined references, overfull boxes, or awkward page breaks.
 
+Recheck the edited argument using [proofs, examples and remarks](../expository-research-writing/references/proofs-and-examples.md).
+Preserve the explanation of the decisive step. Before deleting a second
+proof, check whether it explains a symmetry or gives an extension lost in
+the shorter proof. Keep that insight in the most economical suitable form.
+
 Stop once every remaining heavy ingredient corresponds to a recorded
 obstruction, each step has a single clear job, and further edits would be
 cosmetic churn or degrade readability.

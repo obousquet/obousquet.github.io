@@ -37,6 +37,15 @@ review-and-implement revision passes for single papers or companion series.
   known results, translations/dictionaries, syntheses, and corollaries; match
   verbs (`prove`, `deduce`, `translate`, `assemble`, `recall`) to evidence.
 
+### Abstract and introduction
+
+For a paper review, run the [opening review](../expository-research-writing/SKILL.md#abstract-and-introduction) before reading the
+proofs. Summarize the question and main contribution from the abstract alone.
+Read the introduction independently. Flag the first unexplained term and
+continue the check through the paper. Identify missing motivation, competing
+headlines and claims stronger than the theorem. Give specific replacement
+prose or apply it in editing mode.
+
 ### Terminology & Jargon Audit
 Run this systematically across abstracts, intros, tables, headings, and proofs
 (both `.tex` source and extracted PDF text):
@@ -77,6 +86,15 @@ Run this systematically across abstracts, intros, tables, headings, and proofs
   leaked proof-internal lemma interfaces, or tangled constants, recommend
   `proof-simplification`. Keep `\label` keys safe when moving text and verify
   before/after cross-reference integrity.
+
+### Proofs, examples and remarks
+
+Use the [worked comparison](../expository-research-writing/references/proofs-and-examples.md#worked-example)
+to check a central proof. Locate the first valid step whose purpose is
+unclear and supply a motivating sentence. Recompute the illustrative case
+and check that it exercises the claimed step. For each assertion that an
+assumption is necessary, verify that the example violates the conclusion
+while meeting the other hypotheses. Flag essential reasoning left in remarks.
 
 ### Rendered Presentation
 - Compile with SyncTeX (`latexmk -pdf -synctex=1 main.tex`), scan logs for

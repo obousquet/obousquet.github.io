@@ -130,6 +130,10 @@ The longer review intervals above govern strategy only.
    Prefer standard mathematical vocabulary. Coin a term only for a genuinely
    recurring concept without a suitable standard name. Reserve illustrative
    names for concrete examples. Use one name per object across all three.
+   When a paper's main contribution, scope or terminology changes, run the
+   [opening review](../expository-research-writing/SKILL.md#abstract-and-introduction). Rewrite the abstract and introduction around the
+   current question and answer. Keep minor round results out of the abstract.
+
 4. [Close every round](references/reporting-and-artifacts.md#finish-every-campaign-round),
    including unsuccessful attempts. Sync affected artifacts, commit and push
    the round's changes, and verify the push. Report the mathematics, remaining

@@ -42,6 +42,11 @@ reading it before the example. Can a reader identify the sets, maps and
 claim? Carry clearer wording through the guide, including navigation text,
 controls and worked solutions. Keep the concrete story where it helps.
 
+For a survey or note with an abstract or introduction, adapt the
+[opening review](../expository-research-writing/SKILL.md#abstract-and-introduction). Frame the guiding question and the understanding
+the reader will gain. Introduce the example before the formalism and define
+each term before relying on it. Keep the chapter inventory out of the abstract.
+
 ## 1. Macro-Architecture: Story as a Logical Engine
 
 - **One grand quest + recurring protagonist objects:** Declare the destination
@@ -53,7 +58,7 @@ controls and worked solutions. Keep the concrete story where it helps.
 - **Lakatosian "clash -> forced invention" motivation:** Never open with a wall
   of dry prerequisites. Stage a concrete paradox, computational puzzle, or clash
   between naive definitions first, test explicit cases that break, and introduce
-  each major construction as the exact repair forced by one failure mode (missing
+  a construction by explaining which difficulty it addresses (missing
   solutions -> closure; parallel or boundary misses -> projectivization or
   compactification; collapsing tangency -> intersection multiplicity).
 - **Explicit wayfinding, transition bridges, and skip contracts:** Open major
@@ -107,18 +112,19 @@ honest by relocating bulk rather than deleting edge cases or hypotheses:
 
 ## 3. Micro-Pedagogy: Teaching Abstraction and Mathematical Thinking
 
-- **Four-beat concept micro-cycle:** Introduce each major concept through:
-  1. A familiar or pre-mathematical anchor (explicitly framed as intuition,
-     never a substitute for formal truth).
-  2. A crisp, set-off `Definition` or `Theorem` with exact quantifiers.
-  3. An immediate small calculation on a protagonist example.
-  4. An immediate pathological boundary shock (cancellation trap, positive-char
-     collapse, singularity erupting out of routine algebra) that motivates the
-     next refinement.
-- **Data before theorem & inline micro-checks:** Present small tables, values,
-  or numerical evidence so readers feel the pattern and bewilderment *before*
-  the general theorem explains it; embed brief `Exercise` + immediate `Solution`
-  or `Check` prompts inside prose to keep readers actively verifying.
+- **Make the example do part of the reasoning.** Use the guide to
+  [proofs, examples and remarks](../expository-research-writing/references/proofs-and-examples.md). Pause where the reader can predict the next step.
+  Compute it, explain which feature generalizes, and prove that it does.
+  Return to the example to interpret the result. Add a contrasting case
+  when it exposes an actual misconception or limitation.
+- **Teach the change of viewpoint.** Show the same calculation in the
+  familiar and new notation. Identify what each symbol represents and
+  what the new formulation makes easier. In a diagram or table, walk
+  through one entry before asking the reader to infer the pattern.
+- **Use a second proof selectively.** Explain what question the first
+  proof left unanswered and how the next argument answers it. A brief
+  exercise can let readers discover the key step. Supply its solution
+  before using it further.
 - **Axiom-testing probes or dramatizations (when apt):** For subtle multi-axiom
   objects, test concrete candidate instances—or use a brief structured Q&A—that
   probes each axiom in strict logical sequence to expose both rigid constraints
@@ -143,5 +149,5 @@ honest by relocating bulk rather than deleting edge cases or hypotheses:
   formalized cleanly?
 - Are heuristics visually quarantined, hypotheses and omitted regimes stated with
   truth in advertising, and "picky" conventions explicitly justified?
-- Does each new concept pair a crisp formal statement with small-number checks,
-  boundary shocks, notation guidance, and preempted reader objections?
+- Can readers perform the decisive step on a small example and explain why
+  it works in general? Does each return to an example teach something new?

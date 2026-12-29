@@ -127,3 +127,16 @@ change. Do not rerun every skill or rebuild every artifact after each lemma.
   [write the mathematics directly](.claude/skills/expository-research-writing/SKILL.md#write-the-mathematics-directly).
   Rewrite the densest passage without local labels, even familiar words that
   have been defined and reused. Carry clearer wording throughout the assigned text.
+
+### Abstracts and Introductions
+- [Review each opening independently](.claude/skills/expository-research-writing/SKILL.md#abstract-and-introduction).
+  Frame the research question and its significance before giving results.
+  Lead the abstract toward one central contribution. Move lists of secondary results to the body.
+- Begin the introduction with the problem and motivation before the specialized setup.
+  Define each mathematical term and symbol before relying on it. Assume the reader may
+  have skipped the abstract. Explain the previous limitation and how the main result changes it.
+
+### Writing proofs
+- Explain why the decisive step works and what suggested it. Use a small example
+  that exercises the step. In [proofs, examples and remarks](.claude/skills/expository-research-writing/references/proofs-and-examples.md),
+  distinguish a failed argument from a false conclusion. Support claims of necessity.

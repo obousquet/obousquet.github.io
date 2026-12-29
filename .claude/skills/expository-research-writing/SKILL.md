@@ -99,6 +99,36 @@ of that expression in the relevant field.
   concrete examples alone when they carry no mathematical meaning. Preserve
   exact quotations, cited titles and link targets.
 
+## Abstract and introduction
+
+When writing or revising a paper opening, follow the
+[opening guide and worked examples](references/paper-openings.md).
+Frame the question before announcing results. Give the abstract one central
+contribution and explain its significance. Rebuild the motivation in the
+introduction before the specialized setup. Define every necessary term and
+symbol before relying on it, independently in each opening.
+
+**Read each opening in isolation.** Cover the rest of the paper. Can a reader
+identify the question, why it is difficult or useful, the main advance and its
+limits? Underline the sentence carrying the main contribution. If several
+unrelated claims compete, rewrite around the central question. Read forward
+once more, stopping at every term whose meaning depends on later text.
+Move its definition earlier, describe it directly or defer the claim. Apply
+these fixes before delivery.
+
+## Proofs, examples and remarks
+
+Use the [worked example and reading notes](references/proofs-and-examples.md)
+when writing or revising a substantial argument. Find the first move a reader
+could verify but would struggle to think of. Explain what makes it useful
+before carrying it out. At a change of representation, show how to interpret
+the answer in the original problem. Give an example that exercises this step.
+
+On revision, read the sentences immediately before and after each major
+display. Can the reader tell why the calculation is needed and what it
+establishes? Fix missing explanations where they belong. Keep a remark or
+alternative proof only when it adds an insight the reader can identify.
+
 ## Paper & Theorem Architecture
 
 1. **Motivation and landscape:** state the question, why it matters, and how it
@@ -112,8 +142,8 @@ of that expression in the relevant field.
 4. **Proof strategy before proof details:** lead long proofs with a short roadmap
    explaining the main reductions, key lemmas, and where the hard step lies;
    state simpler special cases first when they illuminate the mechanism, keep
-   intuition tied to lemma statements, and add post-proof remarks noting which
-   hypotheses were indispensable.
+   intuition tied to lemma statements, and distinguish where a proof uses
+   a hypothesis from evidence that the theorem requires it.
 5. **Examples, diagrams, and tables:** include small finite or low-dimensional
    examples near non-obvious definitions, commutative/dependency diagrams, and
    summary/comparison tables only when they reduce reader load.
@@ -125,8 +155,8 @@ of that expression in the relevant field.
 
 - Can a non-expert state the problem, main results, and proof idea after
   skimming only the intro, theorem statements, and roadmaps?
-- Is every central symbol defined before use, backed by at least one worked
-  example, and positioned cleanly against cited prior work?
+- Is every central symbol defined before use? Does each worked example
+  explain a step, distinguish two claims or show the scope of a result?
 - Can the reader identify the objects and operations without translating
   local labels? Are limitations explicit?
 

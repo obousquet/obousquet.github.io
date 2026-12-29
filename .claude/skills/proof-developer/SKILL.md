@@ -67,6 +67,11 @@ Before declaring a claim proved, verify:
 - No gap hidden behind "clearly" or "analogously," and no computational tests or
   conditional claims silently cited as theorems.
 
+For a manuscript proof, follow the guidance on [proofs, examples and remarks](../expository-research-writing/references/proofs-and-examples.md).
+Explain why the crucial construction addresses the difficulty. At the end
+of a reduction, explicitly recover the original claim. Separate a failure
+of this argument from a counterexample to the theorem.
+
 If the proof fails, preserve what is proved honestly and report the exact
 unresolved implication. When promoting finished mathematics, supply crisp LaTeX
 matching project macros/labels (adding a roadmap before long proofs and compiling
