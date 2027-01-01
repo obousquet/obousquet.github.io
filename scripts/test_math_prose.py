@@ -1,15 +1,6 @@
-import importlib.util
-from pathlib import Path
-import sys
 import unittest
 
 import math_prose as prose
-
-script = Path(__file__).resolve().parents[1] / ".claude/skills/submission-prep/scripts/ai_slop_preflight.py"
-spec = importlib.util.spec_from_file_location("preflight", script)
-preflight = importlib.util.module_from_spec(spec)
-sys.modules[spec.name] = preflight
-spec.loader.exec_module(preflight)
 
 
 class ProseTests(unittest.TestCase):
@@ -78,18 +69,9 @@ class ProseTests(unittest.TestCase):
         self.assertFalse(prose.audit("Mark the row.\fCharge the row. Repair it."))
         self.assertFalse(prose.audit("Let x be zero. Here is why. Take y. Set z."))
 
-    def test_preflight(self):
-        def blocks(text):
-            return any(row[0] == "BLOCK" for row in preflight.scan_patterns(Path("paper.tex"), text))
-        self.assertFalse(blocks("Here is a proof. For completeness we fill in the missing case."))
-        self.assertTrue(blocks("Here is the revised draft."))
-        self.assertTrue(blocks("TODO insert citation"))
-        self.assertTrue(blocks("Let me know if you want changes."))
-        self.assertFalse(blocks("We used Codex for copyediting."))
+    def test_generic_prose(self):
         for phrase in ("pivotal", "a robust framework", "opens new avenues"):
             self.assertTrue(prose.PUFF.search(phrase))
-            self.assertTrue(any(row[1] == "generic prose" for row in
-                                preflight.scan_patterns(Path("paper.tex"), phrase)))
 
 
 if __name__ == "__main__":

@@ -1,4 +1,0 @@
-interface:
-  display_name: "Ledger to Journal Writeup"
-  short_description: "Turn proof ledgers into clean journal writeups"
-  default_prompt: "Use $ledger-to-journal-writeup to turn this proof archive into a self-contained LaTeX writeup with formal definitions, plain terminology, appropriately consolidated proofs, and audited proof contracts."
